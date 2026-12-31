@@ -75,7 +75,7 @@ const createTransaction = (db, object, mode) => {
 
 // -----------------------------------------------------------------------------------------
 
-import database from './indexdDB.js';
+import database from './Dependencies/indexedDB.js';
 
 const putGalleryDB = async (page, responseApi) => {
     try {

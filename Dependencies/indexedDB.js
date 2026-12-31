@@ -1,6 +1,6 @@
 const galleryDB = () => {
     return new Promise((resolve, reject) => {
-        const req = window.indexedDB.open("galleryDB", 1);
+        const req = window.indexedDB.open("galleryDB", 2);
 
         req.onupgradeneeded = (e) => {
             const db = e.target.result;
