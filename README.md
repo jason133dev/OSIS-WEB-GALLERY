@@ -35,8 +35,8 @@ To run a local copy of this project on your machine:
 
 1. **Clone the repository and navigate to the project directory:**
    ```bash
-   git clone https://github.com/jason133dev/Website-Gallery-Foto.git
-   cd Website-Gallery-Foto
+   git clone https://github.com/jason133dev/OSIS-WEB-GALLERY
+   cd OSIS-WEB-GALLERY
    ```
 
 2. **Run the application:**
